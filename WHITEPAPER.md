@@ -8,7 +8,7 @@ I'm# 🏗️ Birni 3000: Where Tradition Meets the Future
 
 
 ## 1. 👁️ Executive Summary
-Birni 3000 is a visionary project aimed at bridging the gap between Africa's rich cultural heritage and the burgeoning digital frontier. By integrating **Artificial Intelligence (AI)**, **Web3 (NFTs)**, and **Cybersecurity**, we are building a sustainable ecosystem that addresses real-world challenges in agriculture, security, and economic empowerment.
+Birni 3000 is a visionary project aimed at bridging the gap between Africa's rich cultural heritage and the burgeoning digital frontier. By integrating **Artificial Intelligence (AI)**, **Web3 (NFTs)**, and **, we are building a sustainable ecosystem that addresses real-world challenges in agriculture, security, and economic empowerment.
 
 > *"I am viewing the future through the lens of today."* — Ibrahim Yakubu
 
