@@ -89,11 +89,11 @@ Y_t = A_t \cdot f(K_t, L_t, T_t)
 
 | Variable | English Description | Bayani a Hausa |
 | :--- | :--- | :--- |
-| $Y_t$ | Output: Total agricultural production. | Amfanin gona: Gimshikin darajar tattalin arziki. |
-| $A_t$ | AI Factor: Efficiency through AI innovation. | Tasirin AI: Kirkire-kirkire na fasaha. |
-| $K_t$ | Capital: Smart machinery and investment. | Jari: Kayan aikin zamani da zuba jari. |
-| $L_t$ | Labor: Human expertise and capacity. | Kwadago: Basira da kwarewar manoma. |
-| $T_t$ | Technology: Web3 and Cybersecurity. | Fasaha: Web3 da Cybersecurity don tsaro. |
+| Y_t | Output: Total agricultural production. | Amfanin gona: Gimshikin darajar tattalin arziki. |
+| A_t | AI Factor: Efficiency through AI innovation. | Tasirin AI: Kirkire-kirkire na fasaha. |
+| K_t | Capital: Smart machinery and investment. | Jari: Kayan aikin zamani da zuba jari. |
+| L_t | Labor: Human expertise and capacity. | Kwadago: Basira da kwarewar manoma. |
+| T_t | Technology: Web3 and Cybersecurity. | Fasaha: Web3 da Cybersecurity don tsaro. |
 
 ## 7. 🎯 Social Impact & Youth Empowerment / Tallafin Al'umma da Ingananta Matasa
 
