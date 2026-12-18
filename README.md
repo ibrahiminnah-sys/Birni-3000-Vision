@@ -1,26 +1,4 @@
-> **Founder:** Ibrahim Yakubu (*Khamzas KGC Services*)<br>
-> **Registration:** CAC (BN: 7363970) | SMEDAN (SUIN: SUIN921963599523)<br>
-> **Active Today:** Construction, iron bending, sports pitch maintenance & *African Visionary Legends* (44 artworks on OpenSea, kept off-chain)<br>
-> **Future Roadmap (Vision):** AI, Web3, AgriTech concepts (drones/sensors not yet deployed), cybersecurity & community literacy
-
----
-
-), we integrate Artificial Intelligence (AI), Web3 (NFTs), and Cybersecurity to build a sustainable ecosystem addressing real-world challenges in agriculture, security, and economic empowerment.
-
-> *"I am viewing the future through the lens of today."* — **Ibrahim Yakubu**
-
-### 🇳🇬 Hausa
-Birni 3000 wani babban shiri ne mai hangen nesa da ke da nufin gina gada tsakanin ingantattun al'adun Afirka da sabuwar fasahar zamani na duniya. Karkashin **Khamzas KGC Services** (Raji da CAC BN: 7363970 da SMEDAN SUIN: SUIN921963599523), muna haɗa Fasahar AI, Web3 (NFTs), da Kariya ta Yanar Gizo (Cybersecurity) don gina tsarin da zai warware kalubalen gaske a fannin noma, tsaro, da bunkasa tattalin arzikin al'umma.
-
----
-
-## 2. 🛡️ The Philosophy: "Gadar  bayyana darajar al'adun Afirka (Girmamawa, Mutunci, da Taimakon Juna).
-* **Fasaha a Matsayin Kayan Aiki:** Nuna cewa fasahar zamani ba bakuwa ba ce, illa hanya ce ta inganta rayuwarmu ta hanyar na'urori.
-* **Gadar Ilimi da Fasaha:** Gina tarin dukiya na fasahar zamani domin na baya da matasa masu tasowa.
-
----
-
- # 🏗️ Birni 3000: Official Whitepaper v1.0
+# 🏗️ Birni 3000: Official Whitepaper v1.0
 
 > **Founder:** Ibrahim Yakubu (*Khamzas KGC Services*)<br>
 > **Registration:** CAC (BN: 7363970) | SMEDAN (SUIN: SUIN921963599523)<br>
