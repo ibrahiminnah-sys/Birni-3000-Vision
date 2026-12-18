@@ -1,9 +1,7 @@
-
-> **Founder:** Ibrahim Yakubu (*Khamzas KGC Services*)
-> **Registration:** CAC (BN: 7363970) | SMEDAN (SUIN: SUIN921963599523)
-> **Active Today:** Construction, iron bending, sports pitch maintenance & *African Visionary Legends* (44 artworks on OpenSea, kept off-chain)
+> **Founder:** Ibrahim Yakubu (*Khamzas KGC Services*)<br>
+> **Registration:** CAC (BN: 7363970) | SMEDAN (SUIN: SUIN921963599523)<br>
+> **Active Today:** Construction, iron bending, sports pitch maintenance & *African Visionary Legends* (44 artworks on OpenSea, kept off-chain)<br>
 > **Future Roadmap (Vision):** AI, Web3, AgriTech concepts (drones/sensors not yet deployed), cybersecurity & community literacy
-
 
 ---
 
