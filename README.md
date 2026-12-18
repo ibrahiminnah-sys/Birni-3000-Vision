@@ -4,6 +4,7 @@
 > **Active Today:** Construction, iron bending, sports pitch maintenance & *African Visionary Legends* (44 artworks on OpenSea, kept off-chain)
 > **Future Roadmap (Vision):** AI, Web3, AgriTech concepts (drones/sensors not yet deployed), cybersecurity & community literacy
 
+
 ---
 
 ## 🌐 Table of Contents / Abubuwan Ciki
