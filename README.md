@@ -85,7 +85,7 @@ Muna amfani da ingantattun hanyoyin tsaron yanar gizo don:
 ## 6. 📈 Economic Growth Formula / Lissafin Tattalin Arziki
 
 ### 🇬🇧 English & 🇳🇬 Hausa
-$$Y_t = A_t \cdot f(K_t, L_t, T_t)$$
+Y_t = A_t \cdot f(K_t, L_t, T_t)
 
 | Variable | English Description | Bayani a Hausa |
 | :--- | :--- | :--- |
