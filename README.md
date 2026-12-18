@@ -1,9 +1,8 @@
 
-
-# 🏗️ Birni 3000: Official Whitepaper v1.0
-> **Founder:** Ibrahim Yakubu (*Khamzas KGC Services*)  
-> **Registration:** CAC (BN: 7363970) | SMEDAN (SUIN: SUIN921963599523)  
-> **Ecosystem:** AI, Web3, AgriTech, Cybersecurity & Youth Literacy  
+> **Founder:** Ibrahim Yakubu (*Khamzas KGC Services*)
+> **Registration:** CAC (BN: 7363970) | SMEDAN (SUIN: SUIN921963599523)
+> **Active Today:** Construction, iron bending, sports pitch maintenance & *African Visionary Legends* (44 artworks on OpenSea, kept off-chain)
+> **Future Roadmap (Vision):** AI, Web3, AgriTech concepts (drones/sensors not yet deployed), cybersecurity & community literacy
 
 ---
 
